@@ -133,7 +133,12 @@ body {
 .gallery-heading { padding: 32px 0; }
 .gallery-heading h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 42px); overflow-wrap: anywhere; }
 .gallery-heading p { margin: 0; opacity: 0.8; }
-.gallery-actions { margin-bottom: 28px; }
+.gallery-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+.app-demo { margin-top: 48px; padding: 24px; background: #1e1e1e; border-radius: 16px; scroll-margin-top: 24px; }
+.app-demo h2 { margin: 0 0 24px; font-size: 26px; overflow-wrap: anywhere; }
+.app-demo video { display: block; width: 100%; max-height: 75vh; margin: 0 auto; border-radius: 8px; background: #0f0f0f; }
+.app-demo p { text-align: center; margin-bottom: 0; }
+.app-demo a { color: #ffffff; text-underline-offset: 4px; }
 .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; align-items: start; }
 .screenshot-grid figure { margin: 0; padding: 12px; background: #1e1e1e; border-radius: 16px; min-width: 0; }
 .screenshot-grid a { display: block; border-radius: 8px; }
