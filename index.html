@@ -19,41 +19,171 @@
   </div>
 </header>
 
-<h2 id="projects">Projects</h2>
-<div class="projects">
+<section class="project-section" id="projects" aria-labelledby="projects-title">
+  <h2 id="projects-title">Projects</h2>
+  <p class="section-intro">Mobile apps and ideas beyond the mobile screen.</p>
+  <nav class="project-nav" aria-label="Project categories">
+    <a href="#play-store-apps" class="btn secondary">Apps on Google Play</a>
+    <a href="#flutter-projects" class="btn secondary">Flutter Development</a>
+    <a href="#beyond-flutter" class="btn secondary">Beyond Flutter</a>
+  </nav>
 
-  <div class="project-card">
-    <h3>Weather App</h3>
-    <div class="mockup"> <a href="weatherscreens.html" class="view-btn"> ( Click Here  To View Screenshots )</a></div>
-    <p>A real-time weather application using OpenWeather API with hourly forecasts, dynamic weather icons, and theme switching.</p>
-    <p class="tech">Tech: Flutter, REST API</p>
-    <a class="btn secondary" href="https://github.com/arjunsingh66376/flutter_weather">GitHub Repo</a>
-    <a class="btn"  href="weatherdemo.html" >   Demo Video</a>
-  </div>
+  <section class="project-category" id="play-store-apps" aria-labelledby="play-store-title">
+    <div class="category-heading">
+      <div>
+        <h3 id="play-store-title">Apps on Google Play</h3>
+        <p>Published apps for health, learning, and everyday life.</p>
+      </div>
+      <span class="category-count">2 apps</span>
+    </div>
+    <div class="projects published-grid">
+      <article class="project-card">
+        <a href="bookehealthscreens.html" class="project-preview published-preview" aria-label="View all 5 BookEHealth screenshots">
+          <img src="images/bookehealth/screenshot-1.png" alt="BookEHealth welcome screen" loading="lazy">
+          <img src="images/bookehealth/screenshot-5.png" alt="BookEHealth home and appointment booking" loading="lazy">
+          <span class="preview-label">5 screenshots</span>
+        </a>
+        <div class="project-content">
+          <span class="project-type">Published on Google Play</span>
+          <h4>BookEHealth</h4>
+          <p>A healthcare app to find health professionals, book appointments, and access prescriptions, payment history, and profile details.</p>
+          <div class="project-actions">
+            <a class="btn" href="bookehealthscreens.html">View Screenshots</a>
+            <a class="btn secondary" href="https://play.google.com/store/apps/details?id=com.bookehealth.user&amp;hl=en_IN">View on Google Play</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <a href="learnprofessionalscreens.html" class="project-preview published-preview" aria-label="View all 3 LearnProfessional screenshots">
+          <img src="images/learnprofessional/screenshot-1.png" alt="LearnProfessional AI-powered resume evaluator" loading="lazy">
+          <img src="images/learnprofessional/screenshot-3.png" alt="LearnProfessional mobile learning experience" loading="lazy">
+          <span class="preview-label">3 screenshots</span>
+        </a>
+        <div class="project-content">
+          <span class="project-type">Published on Google Play</span>
+          <h4>LearnProfessional</h4>
+          <p>A learning app with career-focused programs, video lessons, progress tracking, and an AI-powered resume evaluator.</p>
+          <div class="project-actions">
+            <a class="btn" href="learnprofessionalscreens.html">View Screenshots</a>
+            <a class="btn secondary" href="https://play.google.com/store/apps/details?id=com.learnprofessional.app&amp;hl=en_IN">View on Google Play</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
 
-  <div class="project-card">
-    <h3>Movie App</h3>
-    <div class="mockup"> <a href="moviescreens.html" class="view-btn"> ( Click Here  To View Screenshots )</a></div>
-    <p>A TMDB-powered movie browsing app with trending movies, search, watchlist, Firebase favorites, and smooth UI.</p>
-    <p class="tech">Tech: Flutter, Firebase, TMDB API</p>
-    <a class="btn secondary" href="https://github.com/arjunsingh66376/splinter_movieapp">GitHub Repo</a>
-    <a class="btn" href="splinterdemo.html">Demo Video</a>
-  </div>
+  <section class="project-category" id="flutter-projects" aria-labelledby="flutter-title">
+    <div class="category-heading">
+      <div>
+        <h3 id="flutter-title">Flutter Development</h3>
+        <p>Mobile experiences built with Flutter and Dart.</p>
+      </div>
+      <span class="category-count">3 projects</span>
+    </div>
+    <div class="projects flutter-grid">
+      <article class="project-card">
+        <a href="weatherscreens.html" class="project-preview" aria-label="View Weather App screenshots">
+          <img src="images/weatherdark.jpeg" alt="Weather App in dark mode" loading="lazy">
+          <span class="preview-label">View screenshots</span>
+        </a>
+        <div class="project-content">
+          <h4>Weather App</h4>
+          <p>A real-time weather application using OpenWeather API with hourly forecasts, dynamic weather icons, and theme switching.</p>
+          <ul class="tech-tags" aria-label="Technologies"><li>Flutter</li><li>REST API</li></ul>
+          <div class="project-actions">
+            <a class="btn secondary" href="https://github.com/arjunsingh66376/flutter_weather">GitHub Repo</a>
+            <a class="btn" href="weatherdemo.html">Demo Video</a>
+          </div>
+        </div>
+      </article>
 
-  <div class="project-card">
-    <h3>BMI App</h3>
-   <div class="mockup"> 
-    <a href="bmiscreens.html" class="view-btn"> ( Click Here  To View Screenshots )</a>
+      <article class="project-card">
+        <a href="moviescreens.html" class="project-preview" aria-label="View Movie App screenshots">
+          <img src="images/moviehome.jpeg" alt="Movie App home screen" loading="lazy">
+          <span class="preview-label">View screenshots</span>
+        </a>
+        <div class="project-content">
+          <h4>Movie App</h4>
+          <p>A TMDB-powered movie browsing app with trending movies, search, watchlist, Firebase favorites, and smooth UI.</p>
+          <ul class="tech-tags" aria-label="Technologies"><li>Flutter</li><li>Firebase</li><li>TMDB API</li></ul>
+          <div class="project-actions">
+            <a class="btn secondary" href="https://github.com/arjunsingh66376/splinter_movieapp">GitHub Repo</a>
+            <a class="btn" href="splinterdemo.html">Demo Video</a>
+          </div>
+        </div>
+      </article>
 
-       
-    </div> 
-    <p>A clean BMI calculator with accurate results, a modern splash screen, and reusable UI components.</p>
-    <p class="tech">Tech: Flutter</p>
-    <a class="btn secondary" href="https://github.com/arjunsingh66376/flutter_bmi">GitHub Repo</a>
-    <a class="btn"  href="bmidemo.html" >Demo Video</a>
-  </div>
+      <article class="project-card">
+        <a href="bmiscreens.html" class="project-preview" aria-label="View BMI App screenshots">
+          <img src="images/bmi.jpeg" alt="BMI calculator screen" loading="lazy">
+          <span class="preview-label">View screenshots</span>
+        </a>
+        <div class="project-content">
+          <h4>BMI App</h4>
+          <p>A clean BMI calculator with accurate results, a modern splash screen, and reusable UI components.</p>
+          <ul class="tech-tags" aria-label="Technologies"><li>Flutter</li></ul>
+          <div class="project-actions">
+            <a class="btn secondary" href="https://github.com/arjunsingh66376/flutter_bmi">GitHub Repo</a>
+            <a class="btn" href="bmidemo.html">Demo Video</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
 
-</div>
+  <section class="project-category" id="beyond-flutter" aria-labelledby="beyond-title">
+    <div class="category-heading">
+      <div>
+        <h3 id="beyond-title">Beyond Flutter</h3>
+        <p>Exploring new ideas with AI-assisted development and vibe coding.</p>
+      </div>
+      <span class="category-count">4 projects</span>
+    </div>
+    <div class="projects beyond-grid">
+      <!-- Edit each card's title and description below. Replace the placeholder
+           with <img src="images/your-project.jpg" alt="Your project preview">.
+           When ready, replace .project-status with .project-actions containing
+           <a class="btn secondary" href="YOUR_REPO_URL">GitHub Repo</a>
+           <a class="btn" href="YOUR_DEMO_URL">Live Demo</a>. -->
+      <article class="project-card new-project">
+        <div class="project-placeholder" aria-hidden="true"><span>&lt;/&gt;</span></div>
+        <div class="project-content">
+          <span class="project-type">AI-assisted development</span>
+          <h4>New Project 1</h4>
+          <p>Project details coming soon.</p>
+          <span class="project-status">Coming soon</span>
+        </div>
+      </article>
+      <article class="project-card new-project">
+        <div class="project-placeholder" aria-hidden="true"><span>&lt;/&gt;</span></div>
+        <div class="project-content">
+          <span class="project-type">AI-assisted development</span>
+          <h4>New Project 2</h4>
+          <p>Project details coming soon.</p>
+          <span class="project-status">Coming soon</span>
+        </div>
+      </article>
+      <article class="project-card new-project">
+        <div class="project-placeholder" aria-hidden="true"><span>&lt;/&gt;</span></div>
+        <div class="project-content">
+          <span class="project-type">AI-assisted development</span>
+          <h4>New Project 3</h4>
+          <p>Project details coming soon.</p>
+          <span class="project-status">Coming soon</span>
+        </div>
+      </article>
+      <article class="project-card new-project">
+        <div class="project-placeholder" aria-hidden="true"><span>&lt;/&gt;</span></div>
+        <div class="project-content">
+          <span class="project-type">AI-assisted development</span>
+          <h4>New Project 4</h4>
+          <p>Project details coming soon.</p>
+          <span class="project-status">Coming soon</span>
+        </div>
+      </article>
+    </div>
+  </section>
+</section>
 
 <h2>Skills</h2>
 <div class="skills">
