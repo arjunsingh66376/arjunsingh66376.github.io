@@ -139,7 +139,7 @@
         <h3 id="beyond-title">Beyond Flutter</h3>
         <p>Exploring new ideas with AI-assisted development and vibe coding.</p>
       </div>
-      <span class="category-count">4 projects</span>
+      <span class="category-count">2 projects</span>
     </div>
     <div class="projects beyond-grid">
       <!-- Edit each card's title and description below. Replace the placeholder
@@ -150,21 +150,26 @@
       <article class="project-card new-project">
         <div class="project-placeholder" aria-hidden="true"><span>&lt;/&gt;</span></div>
         <div class="project-content">
-          <span class="project-type">AI-assisted development</span>
-          <h4>New Project 1</h4>
-          <p>Project details coming soon.</p>
-          <span class="project-status">Coming soon</span>
+          <h4>Article Fetch</h4>
+          <p>A desktop tool that turns Sonu Exim’s seasonal Inditex records into individual PDFs and a single Excel report.</p>
+          <div class="project-actions">
+            <button type="button" class="btn" onclick="document.getElementById('article-video').showModal()">Demo Video</button>
+            <button type="button" class="btn secondary" onclick="document.getElementById('article-details').showModal()">More Details</button>
+          </div>
         </div>
       </article>
       <article class="project-card new-project">
         <div class="project-placeholder" aria-hidden="true"><span>&lt;/&gt;</span></div>
         <div class="project-content">
-          <span class="project-type">AI-assisted development</span>
-          <h4>New Project 2</h4>
-          <p>Project details coming soon.</p>
-          <span class="project-status">Coming soon</span>
+          <h4>BuyerFetch</h4>
+          <p>A Windows app that collects Sonu Exim’s pending orders across every portal page, checks the total and exports one Excel report.</p>
+          <div class="project-actions">
+            <button type="button" class="btn" onclick="document.getElementById('buyer-video').showModal()">Demo Video</button>
+            <button type="button" class="btn secondary" onclick="document.getElementById('buyer-details').showModal()">More Details</button>
+          </div>
         </div>
       </article>
+      <!--
       <article class="project-card new-project">
         <div class="project-placeholder" aria-hidden="true"><span>&lt;/&gt;</span></div>
         <div class="project-content">
@@ -183,9 +188,50 @@
           <span class="project-status">Coming soon</span>
         </div>
       </article>
+      -->
     </div>
   </section>
 </section>
+
+<dialog class="article-dialog" id="article-video" aria-labelledby="video-title" onclose="this.querySelector('video').pause()">
+  <form method="dialog"><button autofocus>Close</button></form>
+  <h2 id="video-title">Article Fetch Demo</h2>
+  <video controls playsinline preload="none" width="1322" height="768" aria-label="Article Fetch desktop walkthrough" src="videos/article-fetch.mp4"></video>
+  <a href="videos/article-fetch.mp4">Open video separately</a>
+</dialog>
+
+<dialog class="article-dialog" id="article-details" aria-labelledby="article-title">
+  <form method="dialog"><button autofocus>Close</button></form>
+  <h2 id="article-title">Article Fetch</h2>
+  <p class="project-type">In use at <a href="https://www.sonuexim.com/">Sonu Exim</a></p>
+  <h3>The problem</h3>
+  <p>For every article in a season, Sonu Exim’s team needed to collect the overview, sending information and material composition from the Inditex supplier portal. Opening each record and saving those sections by hand made it hard to track which articles were complete when a run was interrupted.</p>
+  <h3>How I solved it</h3>
+  <p>I built a Windows app that lets the team select a season and fetch articles in bulk. It expands the composition details, saves a separate PDF for each article and creates an Excel report that flags missing information and failed records.</p>
+  <p>The team can resume an interrupted run or retry just the failed articles. The original workbook updates with the results, so staff can see what still needs review.</p>
+  <h3>Technology</h3>
+  <p>I used Python and PySide6 for the desktop interface, Playwright to navigate the portal and SQLite to save progress. Pillow, ReportLab and pypdf handle the captured images and PDF checks. Openpyxl creates the Excel report.</p>
+</dialog>
+
+<dialog class="article-dialog" id="buyer-video" aria-labelledby="buyer-video-title" onclose="this.querySelector('video').pause()">
+  <form method="dialog"><button autofocus>Close</button></form>
+  <h2 id="buyer-video-title">BuyerFetch — Pending Orders</h2>
+  <video controls playsinline preload="none" width="1322" height="768" aria-label="BuyerFetch pending orders walkthrough" src="videos/buyerfetch-pending-orders.mp4"></video>
+  <a href="videos/buyerfetch-pending-orders.mp4">Open video separately</a>
+</dialog>
+
+<dialog class="article-dialog" id="buyer-details" aria-labelledby="buyer-title">
+  <form method="dialog"><button autofocus>Close</button></form>
+  <h2 id="buyer-title">BuyerFetch — Pending Orders</h2>
+  <p class="project-type">Built for <a href="https://www.sonuexim.com/">Sonu Exim</a></p>
+  <h3>The problem</h3>
+  <p>Sonu Exim’s team had to work through the supplier portal one page at a time to compile a list of pending orders. A missed page could leave orders out of the report, and an interrupted export made it hard to tell where to pick up.</p>
+  <h3>How I solved it</h3>
+  <p>I built BuyerFetch so staff can connect an existing Chrome session, select Pending Orders and choose the seasons they need. The app collects every results page and checks the number of orders against the portal total before exporting to Excel.</p>
+  <p>The team gets one workbook to review. BuyerFetch saves the run history and progress, so staff can resume interrupted work without starting from the first page.</p>
+  <h3>Technology</h3>
+  <p>I built the Windows interface with Python and PySide6. Playwright controls the built-in browser workflow, while a Chrome extension connects to an existing session. SQLite stores progress and openpyxl writes the Excel report.</p>
+</dialog>
 
 <h2>Skills</h2>
 <div class="skills">
@@ -198,6 +244,10 @@
     <div class="skill-item">UI/UX</div>
     <div class="skill-item">Provider</div>
     <div class="skill-item">Shared Preferences</div>
+    <div class="skill-item">C#</div>
+    <div class="skill-item">Git and Github</div>
+    <div class="skill-item">SQL</div>
+    <div class="skill-item">Playstore Deployment</div>
   </div>
 </div>
 

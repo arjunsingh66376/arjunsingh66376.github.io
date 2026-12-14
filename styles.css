@@ -201,6 +201,24 @@ body {
 .new-project .project-content { min-width: 0; }
 .project-type { color: #ff4d4d; font-size: 14px; margin-bottom: 10px; }
 .project-status { font-size: 14px; opacity: 0.7; margin-top: auto; }
+.article-dialog {
+  box-sizing: border-box;
+  width: min(92vw, 680px);
+  max-height: 90dvh;
+  padding: clamp(16px, 3vw, 32px);
+  background: #1e1e1e;
+  color: white;
+  border: 0;
+  border-radius: 16px;
+}
+.article-dialog::backdrop { background: rgba(0,0,0,.85); }
+.article-dialog form { float: right; margin: 0 0 8px 12px; }
+.article-dialog h2 { margin: 0; text-align: left; font-size: 1.5rem; }
+.article-dialog h3 { margin: 24px 0 4px; }
+.article-dialog p { margin: 8px 0; }
+.article-dialog a { color: inherit; }
+#article-video, #buyer-video { width: min(94vw, 1200px); }
+.article-dialog video { clear: both; display: block; width: 100%; height: auto; max-height: 68dvh; margin: 16px 0; background: #0f0f0f; }
 
 a:focus-visible, button:focus-visible { outline: 2px solid #ff4d4d; outline-offset: 4px; }
 .project-preview:focus-visible { outline-offset: -4px; }
