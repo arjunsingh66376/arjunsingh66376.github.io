@@ -139,7 +139,7 @@
         <h3 id="beyond-title">Beyond Flutter</h3>
         <p>Exploring new ideas with AI-assisted development and vibe coding.</p>
       </div>
-      <span class="category-count">2 projects</span>
+      <span class="category-count">3 projects</span>
     </div>
     <div class="projects beyond-grid">
       <!-- Edit each card's title and description below. Replace the placeholder
@@ -169,16 +169,18 @@
           </div>
         </div>
       </article>
-      <!--
       <article class="project-card new-project">
         <div class="project-placeholder" aria-hidden="true"><span>&lt;/&gt;</span></div>
         <div class="project-content">
-          <span class="project-type">AI-assisted development</span>
-          <h4>New Project 3</h4>
-          <p>Project details coming soon.</p>
-          <span class="project-status">Coming soon</span>
+          <h4>AI Verification Agent</h4>
+          <p>A voice agent that calls former employers to verify employment details, then emails HR the employee documents.</p>
+          <div class="project-actions">
+            <button type="button" class="btn" onclick="document.getElementById('verification-video').showModal()">Demo Video</button>
+            <button type="button" class="btn secondary" onclick="document.getElementById('verification-details').showModal()">More Details</button>
+          </div>
         </div>
       </article>
+      <!--
       <article class="project-card new-project">
         <div class="project-placeholder" aria-hidden="true"><span>&lt;/&gt;</span></div>
         <div class="project-content">
@@ -231,6 +233,26 @@
   <p>The team gets one workbook to review. BuyerFetch saves the run history and progress, so staff can resume interrupted work without starting from the first page.</p>
   <h3>Technology</h3>
   <p>I built the Windows interface with Python and PySide6. Playwright controls the built-in browser workflow, while a Chrome extension connects to an existing session. SQLite stores progress and openpyxl writes the Excel report.</p>
+</dialog>
+
+<dialog class="article-dialog" id="verification-video" aria-labelledby="verification-video-title" onclose="this.querySelector('video').pause()">
+  <form method="dialog"><button autofocus>Close</button></form>
+  <h2 id="verification-video-title">AI Verification Agent Demo</h2>
+  <video controls playsinline preload="none" width="368" height="368" aria-label="Background verification call and email demo" src="videos/verification-agent.mp4"></video>
+  <a href="videos/verification-agent.mp4">Open video separately</a>
+</dialog>
+
+<dialog class="article-dialog" id="verification-details" aria-labelledby="verification-title">
+  <form method="dialog"><button autofocus>Close</button></form>
+  <h2 id="verification-title">AI Verification Agent</h2>
+  <p class="project-type">Employment background checks · Prototype</p>
+  <h3>The problem</h3>
+  <p>For each background check, analysts call a former employer’s HR team, ask a standard set of questions and record the answers. They then prepare an email, attach employee documents and follow up. Repeating those steps across many cases can take hours.</p>
+  <h3>How I solved it</h3>
+  <p>I built a prototype that starts with one row in Excel. An analyst enters the HR contact’s name, phone number, company and location. The agent calls that person, asks the verification questions and collects their answers during the conversation.</p>
+  <p>After the call, the agent drafts and sends a follow-up email with the employee documents attached. This gives analysts a consistent process for routine cases and leaves them more time to investigate incomplete or conflicting answers.</p>
+  <h3>Technology</h3>
+  <p>I used Python to coordinate the workflow, Twilio to place calls and ElevenLabs for the agent’s voice. WebSockets stream audio between the call and the voice agent in real time.</p>
 </dialog>
 
 <h2>Skills</h2>
